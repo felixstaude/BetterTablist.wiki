@@ -1,6 +1,6 @@
-# TablistCustomizer Plugin Wiki
+# Better Tablist Plugin Wiki
 
-Welcome to the **TablistCustomizer** Wiki! This documentation provides everything you need to know about installing, configuring, and using the TablistCustomizer plugin for Minecraft servers. The plugin allows for animated, personalized, and dynamic tablists per player, and supports PlaceholderAPI.
+Welcome to the **Better Tablist** Wiki! This documentation provides everything you need to know about installing, configuring, and using the Better Tablist plugin for Minecraft servers. The plugin allows for animated, personalized, and dynamic tablists per player, and supports PlaceholderAPI.
 
 ---
 
@@ -213,5 +213,5 @@ Yes! If PlaceholderAPI is installed, all `%placeholders%` will be parsed.
 
 ## 🎉 Thanks
 
-Thanks for using TablistCustomizer! Contributions, issues and feedback are welcome!
+Thanks for using Better Tablist! Contributions, issues and feedback are welcome!
 
