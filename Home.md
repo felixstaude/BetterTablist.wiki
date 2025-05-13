@@ -2,6 +2,8 @@
 
 # **--OUTDATED--**
 will update soon
+use README.md for information about the plugin and how to use it
+
 
 Welcome to the **Better Tablist** Wiki! This documentation provides everything you need to know about installing, configuring, and using the Better Tablist plugin for Minecraft servers. The plugin allows for animated, personalized, and dynamic tablists per player, and supports PlaceholderAPI.
 
